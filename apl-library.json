@@ -1,0 +1,20 @@
+{
+  "name": "purl",
+  "package": "purl",
+  "version": "1.0.0",
+  "title": "مكتبة purl — مكتبة purl للغة APL للغة APL",
+  "description": "مكتبة purl للغة APL. كلمات عربية للغة APL تلف حزمة purl.",
+  "entry": "purl_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "purl"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "purl"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-purl"
+}
